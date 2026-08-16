@@ -1,0 +1,71 @@
+import { RoadmapStep } from '../types';
+
+export const initialRoadmap: RoadmapStep[] = [
+  {
+    id: 'step-1',
+    order: 1,
+    title: 'Foundational Content & Communication Craft',
+    roleTarget: 'Freelance & Student Writer',
+    timeframe: 'Months 1–3',
+    description: 'Establish core writing workflows, build personal portfolio site with 5 polished writing samples, and master social storytelling tools like Canva.',
+    status: 'completed',
+    recommendedActions: [
+      'Publish 4 high-quality articles on Medium or Substack',
+      'Create 10 Canva design templates for social media carousels',
+      'Compile a clean Notion or Google Drive portfolio showcasing work',
+    ],
+    requiredSkills: ['Writing', 'Copywriting', 'Canva', 'Social Media', 'Communication'],
+    suggestedCourses: ['Canva Design Mastery for Social Media & Brands'],
+  },
+  {
+    id: 'step-2',
+    order: 2,
+    title: 'Skill Expansion: SEO & Analytical Foundations',
+    roleTarget: 'Junior Content Writer / Social Media Assistant',
+    timeframe: 'Months 3–6',
+    description: 'Bridge critical skill gaps in Search Engine Optimization (SEO) and basic Google Analytics 4 (GA4) to double your hiring match rate for modern African tech startups.',
+    status: 'in-progress',
+    recommendedActions: [
+      'Complete the free 2.5-hour SEO for Beginners YouTube masterclass',
+      'Earn the free Google Analytics 4 Certification badge',
+      'Write 2 SEO-optimized blog posts targeting low-competition Nigerian search queries',
+    ],
+    requiredSkills: ['SEO', 'Google Analytics', 'Content Creation', 'Research'],
+    suggestedCourses: [
+      'SEO for Beginners: How to Rank on Google Fast',
+      'Google Analytics 4 (GA4) Certification Course',
+    ],
+  },
+  {
+    id: 'step-3',
+    order: 3,
+    title: 'Landing Entry-Level Tech & Agency Roles',
+    roleTarget: 'Full-time Content Writer / Digital Marketer',
+    timeframe: 'Months 6–12',
+    description: 'Apply to verified entry-level roles on Career AI Nigeria, optimize your CV with quantifiable performance metrics (e.g. "+40% reach, 10k reads"), and ace interviews.',
+    status: 'next',
+    recommendedActions: [
+      'Track at least 8 target applications across Lagos and remote startups',
+      'Practice interview questions with the simulated Career AI Coach',
+      'Incorporate conversion copywriting principles into email campaigns',
+    ],
+    requiredSkills: ['Email Marketing', 'Content Strategy', 'Copywriting'],
+    suggestedCourses: ['Email Marketing & Copywriting Masterclass'],
+  },
+  {
+    id: 'step-4',
+    order: 4,
+    title: 'Career Advancement & Strategic Leadership',
+    roleTarget: 'Senior Content Strategist / Lead Communications Manager',
+    timeframe: 'Year 2+',
+    description: 'Transition from tactical execution to high-level content strategy, audience growth funnels, brand positioning, and managing junior writers.',
+    status: 'upcoming',
+    recommendedActions: [
+      'Design multi-channel content roadmaps for fast-growing companies',
+      'Lead quarterly growth experiments and conversion optimization',
+      'Mentor emerging African writers and build industry thought leadership',
+    ],
+    requiredSkills: ['Content Strategy', 'Project Management', 'Data Analysis'],
+    suggestedCourses: ['Content Strategy & Editorial Calendar Planning'],
+  },
+];

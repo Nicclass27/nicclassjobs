@@ -1,0 +1,6 @@
+{
+  "name": "Career AI Nigeria",
+  "description": "Mobile-first career opportunity discovery, skill gap analysis, and AI career coaching platform for Nigerian students, graduates, and early-career professionals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

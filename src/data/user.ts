@@ -1,0 +1,42 @@
+import { UserProfile } from '../types';
+
+export const initialDemoUser: UserProfile = {
+  id: 'usr_amaka_01',
+  name: 'Amaka Johnson',
+  email: 'amaka.johnson@example.ng',
+  avatarUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80',
+  location: 'Lagos, Nigeria',
+  state: 'Lagos',
+  country: 'Nigeria',
+  education: {
+    degree: 'B.Sc. Mass Communication',
+    field: 'Mass Communication & Media Studies',
+    institution: 'University of Lagos (UNILAG)',
+    graduationYear: '2024',
+    status: 'Graduated',
+  },
+  skills: [
+    'Writing',
+    'Copywriting',
+    'Canva',
+    'Social Media',
+    'Content Creation',
+    'Communication',
+    'Research',
+    'Storytelling',
+  ],
+  experienceYears: '1 year freelance content experience',
+  experienceSummary: 'Created engaging social content and blog posts for Nigerian tech startups, managed Instagram & LinkedIn pages, and authored email newsletters.',
+  careerInterests: [
+    'Content Writing',
+    'Digital Marketing',
+    'Social Media',
+    'Communications',
+    'Brand Storytelling',
+  ],
+  workPreference: 'Remote',
+  targetRole: 'Content Writer / Digital Marketing Specialist',
+  bio: 'Passionate Nigerian storyteller & graduate specializing in digital content, creative writing, and high-impact social media management for growing African brands.',
+  hasCompletedAssessment: true,
+  readinessScore: 68,
+};
